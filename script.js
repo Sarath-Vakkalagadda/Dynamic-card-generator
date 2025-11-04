@@ -36,4 +36,6 @@ function mus(){
     const  f = document.getElementById("duration").value;
     createCard(a,b,c,d,e,f)
 
+
 }
+#asd
